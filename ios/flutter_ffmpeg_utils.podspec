@@ -12,7 +12,7 @@ A plugin that allows you to execute FFmpeg commands in your Flutter app on Andro
   s.homepage         = 'https://github.com/Raghav117/flutter_ffmpeg_utils'
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'Raghav Garg' => 'raghavgarg.81.rg@gmail.com' }
-  s.ios.deployment_target = '13.0'
+  s.ios.deployment_target = '9.0'
   s.source           = { :path => '.' }
   s.source_files = 'Classes/**/*'
   s.dependency 'Flutter'
